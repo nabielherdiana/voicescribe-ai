@@ -1,0 +1,4 @@
+pyaudio
+numpy
+websockets
+python-dotenv
